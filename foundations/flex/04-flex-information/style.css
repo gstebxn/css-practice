@@ -1,6 +1,31 @@
 body {
   font-family: 'Courier New', Courier, monospace;
+  font-size: 24px;
+  text-align: center;
 }
+
+/* .main{
+  display:flex;
+  flex-flow:column;
+  align-items: center;
+  gap: 32px;
+} */
+
+.frame{
+  display: flex;
+  gap:52px;
+  justify-content: center;
+}
+.card1,.card2,.card3,.card4{
+  /* display:flex;
+  flex-flow: column wrap;  
+  align-items: center;*/
+  max-width:200px;
+} 
+/* .text{
+  display: flex;
+  text-align: center;
+} */
 
 img {
   width: 100px;
@@ -10,6 +35,7 @@ img {
 .title {
   font-size: 36px;
   font-weight: 900;
+  margin-bottom:32px;
 }
 
 /* do not edit this footer */

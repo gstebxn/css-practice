@@ -1,6 +1,15 @@
-.header  {
+/* added lines commenting unecessary lines of code*/
+
+
+.header {
   font-family: monospace;
   background: papayawhip;
+  display: flex;
+  /* flex-flow: row; */
+  align-items: center;
+  justify-content:space-between; /*Note that the value of space-between by itself already lines the items to start-center-end respectively*/
+  /* margin: 0px; unecessary for the desired solution */
+  padding: 9px;  /*the solution has a value of 8px*/
 }
 
 .logo {
@@ -9,17 +18,41 @@
   color: tomato;
   background: white;
   padding: 4px 32px;
+  /* margin:10px; unecessary, header properties already affect this item */
+  /* align-self: center; unecessary for the reasons stated in the header*/
+  /* flex: 0 1 auto; unecessary*/
 }
 
 ul {
   /* this removes the dots on the list items*/
   list-style-type: none;
+  /* flex:auto; unecessary */
+  padding: 0;
+  margin: 0;
+  display: flex;
+  /* flex-flow: row; the default value is arlready row. */
+  gap: 10px;
 }
 
+
 a {
-  font-size: 22px;
+  font-size: 18px;
   background: white;
   padding: 8px;
   /* this removes the line under the links */
   text-decoration: none;
+
 }
+/*uneccessary, the properties stated in the header and ul sections already reach the desired effect
+.left-links{
+  justify-self: flex-start;
+  flex: 0 1 auto;
+  margin-left:8px;
+}
+
+.right-links{
+  justify-self: flex-end;
+  flex: 0 1 auto;
+  margin-right:8px;*/
+
+

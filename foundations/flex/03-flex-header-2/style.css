@@ -1,4 +1,4 @@
-/* this is some magical font-importing.  
+/* this is some magical font-importing.
 you'll learn about it later. */
 @import url('https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;1,900&display=swap');
 
@@ -12,6 +12,11 @@ body {
   background: white;
   border-bottom: 1px solid #ddd;
   box-shadow: 0 0 8px rgba(0,0,0,.1);
+  display: flex;
+  /* align-items: center; in the solution, the justify-content property is in the header and the align properties in its children*/
+  /* What happens is: when there is only two divs (left and right) space-between puts them on the far edges of the header div */
+  justify-content: space-between;
+  padding: 8px;
 }
 
 .profile-image {
@@ -45,4 +50,21 @@ a {
 
 ul {
   list-style-type: none;
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+.rightdiv, .leftdiv{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  /* justify-content:flex-end; */
+  /* flex:1 1 auto; */
+/* }
+.leftdiv{
+  display: flex;
+  align-items: center;
+  justify-content: flex start;
+  gap:16px; */
 }
